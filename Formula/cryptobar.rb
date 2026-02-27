@@ -1,9 +1,9 @@
 class Cryptobar < Formula
   desc "Real-time cryptocurrency prices in your macOS menu bar"
   homepage "https://colin-nian.github.io/cryptobar/"
-  url "https://github.com/colin-nian/cryptobar/releases/download/v1.1.0/CryptoBar-v1.1.0-macOS.zip"
-  sha256 "ff39645156b99b80b42ed9d09efae9caa22256bf5aee9d06fb95d509a55c4236"
-  version "1.1.0"
+  url "https://github.com/colin-nian/cryptobar/releases/download/v1.2.0/CryptoBar-v1.2.0-macOS.zip"
+  sha256 "1b9ba7823a2b82bd6a32f1e7945f412d43a7fb5d84b5ed7f857f78d6378f3a48"
+  version "1.2.0"
   license "MIT"
 
   depends_on :macos
